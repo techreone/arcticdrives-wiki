@@ -1,0 +1,29 @@
+{
+  "slug": "arctic-drive",
+  "name": "Arctic Drive",
+  "description": "Arctic Drive guides for new drivers: first-night setup, hauling and fuel math, damage control, recycling, base vehicles, route reading and 1-4 player co-op.",
+  "about": "Arctic Drive is a first-person co-op survival sim about keeping a truck alive in a frozen road network. This wiki turns the official store page, patch notes and launch-window footage into checklists you can use in the cab: what to load, how far a jerrycan goes, which part to fix first, and how to split jobs across four players.",
+  "categories": [
+    {
+      "slug": "getting-started",
+      "name": "Getting Started",
+      "description": "The first 20 minutes, first-night shelter and crew roles"
+    },
+    {
+      "slug": "truck-and-cargo",
+      "name": "Truck & Cargo",
+      "description": "Hauling, fuel, repairs, recycling, crafting and base vehicles"
+    },
+    {
+      "slug": "world-and-routes",
+      "name": "World & Routes",
+      "description": "Reading the map, spotting fuel stops and surviving icy bends"
+    },
+    {
+      "slug": "game-info",
+      "name": "Game Info",
+      "description": "Early Access status, roadmap, system requirements and FAQ"
+    }
+  ],
+  "icon": "/images/site/icon-256.webp"
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "label": "Getting Started",
+    "slugs": ["first-20-minutes", "co-op-roles"]
+  },
+  {
+    "label": "Truck & Cargo",
+    "slugs": ["hauling-and-fuel", "repair-and-damage", "recycling-and-crafting", "base-vehicles"]
+  },
+  {
+    "label": "World & Routes",
+    "slugs": ["route-reading"]
+  },
+  {
+    "label": "Game Info",
+    "slugs": ["early-access-roadmap", "specs-and-platforms", "faq"]
+  }
+]
